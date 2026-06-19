@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Мой блог</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Мой блог</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Thu, 18 Jun 2026 14:30:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Мой новый пост</title>
+      <link>http://localhost:1313/posts/moj-novyj-post/</link>
+      <pubDate>Thu, 18 Jun 2026 14:30:00 +0300</pubDate>
+      <guid>http://localhost:1313/posts/moj-novyj-post/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Проектирование в 2026</title>
+      <link>http://localhost:1313/posts/novyj-post/</link>
+      <pubDate>Thu, 18 Jun 2026 13:02:00 +0300</pubDate>
+      <guid>http://localhost:1313/posts/novyj-post/</guid>
+      <description>&lt;h2 id=&#34;вступление&#34;&gt;Вступление&lt;/h2&gt;
+&lt;p&gt;Современное проектирование зданий и инфраструктуры уже невозможно представить без BIM-технологий (Building Information Modeling). Однако сегодня BIM — это не просто 3D-модель с данными. Это экосистема, которая активно впитывает новые технологии, и главный драйвер изменений прямо сейчас — &lt;strong&gt;искусственный интеллект (AI)&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;В этом посте я расскажу, какие услуги в сфере BIM становятся востребованными, как AI-помощники интегрируются в &lt;strong&gt;Autodesk Revit&lt;/strong&gt; и какие перспективы открываются перед проектировщиками.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-современные-bim-услуги-что-сейчас-в-топе&#34;&gt;🏗️ Современные BIM-услуги: что сейчас в топе&lt;/h2&gt;
+&lt;p&gt;Рынок BIM-услуг вышел далеко за рамки простого «начертить модель». Сегодня востребованы:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

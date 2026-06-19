@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Мой блог</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Мой блог</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Thu, 18 Jun 2026 14:30:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Мой новый пост</title>
+      <link>http://localhost:1313/posts/moj-novyj-post/</link>
+      <pubDate>Thu, 18 Jun 2026 14:30:00 +0300</pubDate>
+      <guid>http://localhost:1313/posts/moj-novyj-post/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Проектирование в 2026</title>
+      <link>http://localhost:1313/posts/novyj-post/</link>
+      <pubDate>Thu, 18 Jun 2026 13:02:00 +0300</pubDate>
+      <guid>http://localhost:1313/posts/novyj-post/</guid>
+      <description>&lt;h2 id=&#34;вступление&#34;&gt;Вступление&lt;/h2&gt;
+&lt;p&gt;Современное проектирование зданий и инфраструктуры уже невозможно представить без BIM-технологий (Building Information Modeling). Однако сегодня BIM — это не просто 3D-модель с данными. Это экосистема, которая активно впитывает новые технологии, и главный драйвер изменений прямо сейчас — &lt;strong&gt;искусственный интеллект (AI)&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;В этом посте я расскажу, какие услуги в сфере BIM становятся востребованными, как AI-помощники интегрируются в &lt;strong&gt;Autodesk Revit&lt;/strong&gt; и какие перспективы открываются перед проектировщиками.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-современные-bim-услуги-что-сейчас-в-топе&#34;&gt;🏗️ Современные BIM-услуги: что сейчас в топе&lt;/h2&gt;
+&lt;p&gt;Рынок BIM-услуг вышел далеко за рамки простого «начертить модель». Сегодня востребованы:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;h2 id=&#34;андрей-скородумов--современный-российский-художник&#34;&gt;Андрей Скородумов — современный российский художник&lt;/h2&gt;
+&lt;p&gt;Андрей Скородумов — российский современный художник, родился 28 августа 1977 года в Москве, в районе Кутузовского проспекта.&lt;/p&gt;
+&lt;h3 id=&#34;образование-и-творческий-путь&#34;&gt;Образование и творческий путь&lt;/h3&gt;
+&lt;p&gt;Художник получил образование в Италии, а также в творческом сообществе Брайтона (Великобритания). Такое международное обучение сформировало его уникальный взгляд на искусство, сочетающий европейские традиции с современными подходами.&lt;/p&gt;
+&lt;h3 id=&#34;выставки&#34;&gt;Выставки&lt;/h3&gt;
+&lt;p&gt;Важным событием стала его &lt;strong&gt;персональная выставка в библиотеке №24 имени Назыма Хикмета&lt;/strong&gt; в Москве (САО, м. «Сокол»). Выставка, проходившая с 1 по 31 мая, была посвящена любимому району художника — Соколу, где он живет с 1977 года. Картины были выполнены в разных техниках, и сам художник приглашал всех желающих посетить экспозицию.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Первый Пост on Мой блог</title>
+    <link>http://localhost:1313/tags/%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/</link>
+    <description>Recent content in Первый Пост on Мой блог</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Thu, 18 Jun 2026 14:30:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Мой новый пост</title>
+      <link>http://localhost:1313/posts/moj-novyj-post/</link>
+      <pubDate>Thu, 18 Jun 2026 14:30:00 +0300</pubDate>
+      <guid>http://localhost:1313/posts/moj-novyj-post/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
